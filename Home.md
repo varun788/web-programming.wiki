@@ -17,3 +17,9 @@ Using JetBrains Account I SIgned in into the Webstorm.
 
 3. Using Github Desktop Pusing the files into the repository:
  ![Desktop](https://github.com/varun788/web-programming/blob/master/web/icp1/documentation/git%20hub%20desktop.JPG)
+
+4. Forking existing repository:
+![After fork](https://github.com/varun788/web-programming/blob/master/web/icp1/documentation/fork.JPG)
+
+5. Creating Branch:
+![Branch](https://github.com/varun788/web-programming/blob/master/web/icp1/documentation/branch.JPG)
